@@ -1,0 +1,87 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: hidden;
+}
+header{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: black;
+  align-items: center;
+  padding: 20px;
+}
+header > ul{
+  display: flex;
+  width: 100vw;
+  margin-top: 15px;
+  justify-content: center;
+  align-items:center;
+}
+header > ul > a{
+  margin: auto;
+  list-style-type: none;
+  border: 1px solid rgb(255, 255, 255);
+  border-radius: 10px;
+  padding: 10px;
+
+  color: white;
+}
+header > ul > a:hover{
+  background-color: rgb(0, 0, 0);
+  color: white;
+  border: 1px solid white;
+}
+header > ul > a:hover{
+  color: white;
+}
+header >ul  > a{
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  list-style-type: none;
+}
+.titulo{
+  margin: auto;
+  margin-top: 10px;
+}
+.tituloheader{
+  display: flex;
+  gap: 20px;
+  justify-content: baseline;
+  align-items: center;
+  margin-bottom: 30px;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+.sif{
+  border: 1px solid rgb(255, 255, 255);
+  border-radius: 50%;
+  padding: 10px;
+
+}
+.imglogo{
+  width: 300px;
+  height: 100px;
+  background-color: black;
+  position: fixed;
+  left: 90px;
+  border: 1px solid white;
+  top: 40px;
+  box-shadow: 5px 5px 5px rgb(1, 255, 35);
+  animation: piscar-borda 1s steps(1,end) infinite;
+}
+
+@keyframes piscar-borda{
+  0%,100%{
+    border-color: green;
+    box-shadow: 5px 5px 5px gree;
+  }
+  50%{
+    border-color: transparent; 
+    box-shadow: none;
+  }
+}

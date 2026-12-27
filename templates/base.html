@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block tittle%}sistema{% endblock %}</title>
+  <link rel="stylesheet" href="../static/css/base.css">
+  <link rel="icon" type="image/x-icon" href="{{url_for('static', filename= 'img/favicon.ico')}}">
+</head>
+<body>
+  <header>
+    <img src="../static/img/Orçamento pessoal black.jpg" alt="" class="imglogo">
+    <div class="tituloheader">
+      <img src="../static/img/favicon.ico" alt="" class="sif">
+    <h1>{%block titulo%}titulo{% endblock %}</h1>
+    </div>
+    <ul>
+      <a href="/">Home</a>
+      <a href="/planos">Planos</a>
+      <a href="/contas">Contas</a>
+      <a href="/orcamentos">Orçamentos</a>
+      <a href="/logout">Sair</a>
+      <a href="/perfil">Menu</a>
+    </ul>
+  </header>
+  <div class="container">
+  {%block content%}{% endblock %}
+  </div>
+</body>
+</html>

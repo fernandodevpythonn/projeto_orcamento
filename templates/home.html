@@ -1,0 +1,28 @@
+{%extends "base.html"%}
+{%block tittle%}Home{% endblock %}
+{%block titulo%}Página inicial{% endblock %}
+
+{% block content %}
+<link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='css/home.css') }}"
+>
+<div class="home-container">
+<h1 class="titulo">ola, (nome do usuario), seja bem vindo!<br> Faça o gerenciamento do seu orçamento e evite conflitos financeiros!<br>
+    <div class="opcoes">
+       <p>
+        <a href="">Adicionar conta</a>
+       </p>
+       <p>
+        <a href="">Adicionar plano</a>
+       </p>
+       <p>
+        <a href="">Adicionar orçamento</a>
+       </p>
+    </div>
+    
+</h1>
+</div>
+
+
+{% endblock %}

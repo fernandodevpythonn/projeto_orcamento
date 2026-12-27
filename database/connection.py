@@ -36,3 +36,11 @@ class BancoMysql:
   def executar(self,sql,parametros=None):
     self.cursor.execute(sql,parametros or ())
     self.conexao.commit()
+
+  def consultar(self,sql,parametros=None):
+    self.cursor.execute(sql,parametros or ())
+    return self.cursor.fetchall()
+
+  def consultar_um(self,sql,parametros=None):
+    self.cursor.execute(sql,parametros or ())
+    return self.cursor.fetchone()
