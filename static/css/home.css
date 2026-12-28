@@ -24,8 +24,7 @@
 }
 .opcoes > p {
   border: 1px solid black;
-  padding: 5px;
-  background-color: greenyellow;
+  background-color: rgb(10, 255, 10);
   border-radius: 10px;
   margin: auto;
   margin-top: 20px;
@@ -33,6 +32,7 @@
 .opcoes > p > a{
   text-decoration: none;
   color: black;
+  padding: 10px;
 }
 .opcoes > p:hover{
   border:none;
