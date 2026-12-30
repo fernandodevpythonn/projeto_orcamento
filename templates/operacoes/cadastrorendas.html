@@ -1,0 +1,26 @@
+{% extends 'base.html'%}
+{% block tittle %}página de cadastro de rendas{% endblock %}
+{% block titulo %}Cadastro de rendas{% endblock %}
+{% block content%}
+<link rel="stylesheet" href="{{url_for('static',filename='css/rendas.css')}}">
+<div class="block">
+    <form action="">
+        <h2>Cadastrar renda</h2>
+        <p>
+            <label for="renda">Renda:</label>
+            <input type="text" id="renda" name="renda" placeholder="Fonte de renda" required>
+        </p>
+        <p>
+            <label for="valor">Valor:</label>
+            <input type="number" name="valor" id="valor" placeholder="Valor total da renda" required>
+        </p>
+        <p>
+            <label for="tipo">Tipo:</label>
+            <select name="tipo" id="tipo">
+              <option value="fixa">Fixa</option>
+              <option value="variavel">Váriavel</option>
+            </select>
+        </p>
+    </form>
+</div>
+{% endblock %}

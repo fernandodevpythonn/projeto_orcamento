@@ -1,0 +1,36 @@
+{% extends 'base.html'%}
+
+{% block tittle%}pagina de contas{% endblock %}
+{% block titulo %}Página de cadastro de despesas{% endblock %}
+{% block content%}
+<link rel="stylesheet" href="{{url_for('static',filename='css/despesas.css')}}">
+
+<div class="block">
+    <form action="{{url_for('cadastrardespesa')}}" method="POST">
+        <h2>Cadastrar despesa</h2>
+        <p>
+            <label for="despesa">Despesa:</label>
+            <input type="text" id="despesa" name="despesa" placeholder="Nome da despesa" required>
+        </p>
+        <p>
+            <label for="valor">Valor:</label>
+            <input type="number" name="valor" id="valor" placeholder="Valor da conta" required>
+        </p>
+        <p>
+            <label for="tipo">Tipo:</label>
+            <select name="tipo" id="tipo">
+                <option value="fixa">Fixa</option>
+                <option value="variavel">Variável</option>
+            </select>
+        </p>
+        <p>
+            <label for="data">Data de pagamento:</label>
+            <input type="date" name="data" id="data" required>
+        </p>
+        <p class="sub">
+            <input type="submit" value="Cadastrar">
+        </p>
+    </form>
+</div>
+
+{% endblock%}

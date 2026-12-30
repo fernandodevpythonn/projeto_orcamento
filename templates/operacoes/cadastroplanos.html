@@ -1,0 +1,30 @@
+{% extends 'base.html'%}
+
+{% block tittle%}pagina de planos{% endblock %}
+{% block titulo %}Página de cadastro de planos{% endblock %}
+{% block content%}
+<link rel="stylesheet" href="{{url_for('static',filename='css/cadastrocontasplanos.css')}}">
+
+<div class="block">
+    <form action="">
+        <h2>Cadastrar plano</h2>
+        <p>
+            <label for="plano">Plano:</label>
+            <input type="text" id="plano" name="plano" placeholder="Nome do plano" required>
+        </p>
+        <p>
+            <label for="valor">Valor:</label>
+            <input type="number" name="valor" id="valor" placeholder="Valor do plano" required>
+        </p>
+        <p>
+            <label for="obs">Observação:</label>
+            <input type="text" name="obs" id="obs" placeholder="Observação" required>
+        </p>
+        <p>
+            <label for="data">Data:</label>
+            <input type="date" name="data" id="data" required>
+        </p>
+    </form>
+</div>
+
+{% endblock%}

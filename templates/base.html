@@ -6,6 +6,9 @@
   <title>{% block tittle%}sistema{% endblock %}</title>
   <link rel="stylesheet" href="../static/css/base.css">
   <link rel="icon" type="image/x-icon" href="{{url_for('static', filename= 'img/favicon.ico')}}">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=home" />
 </head>
 <body>
   <header>
@@ -15,12 +18,15 @@
     <h1>{%block titulo%}titulo{% endblock %}</h1>
     </div>
     <ul>
-      <a href="/">Home</a>
+
+      <a href="/"><span class="material-symbols-outlined">
+home
+</span></a>
       <a href="/planos">Planos</a>
-      <a href="/contas">Contas</a>
+      <a href="/despesas">Despesas</a>
       <a href="/orcamentos">Orçamentos</a>
-      <a href="/logout">Sair</a>
-      <a href="/perfil">Menu</a>
+      <a href="/rendas">Rendas</a>
+      <a href="" class="menua"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="40px" width="40px" fill="#FFFFFF"><path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z"/></svg></a>
     </ul>
   </header>
   <div class="container">
